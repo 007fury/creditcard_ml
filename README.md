@@ -1,4 +1,4 @@
-# 💳 Credit Card Default Prediction (Taiwan) — Full Repo
+# 💳 Credit Card Default Prediction (Taiwan)
 
 End‑to‑end ML pipeline using the **UCI Default of Credit Card Clients (Taiwan)** dataset.  
 Includes EDA, preprocessing, clustering, binary & multi‑class classification, SHAP explanations, and model tuning.
